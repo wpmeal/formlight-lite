@@ -1,0 +1,110 @@
+.wplb-flex-container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.wplb-flex-container .wplb-left-panel {
+    flex: 1;
+    min-width: 45%;
+}
+
+.wplb-flex-container .wplb-right-panel {
+    flex: 1;
+    min-width: 45%;
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.wplb-flex-container .wplb-right-panel h4 {
+    margin-top: 0;
+    font-size: 15px;
+    font-weight: 600;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.wplb-flex-container .wplb-preview-inner {
+    margin-top: 10px;
+}
+
+.wplb-flex-container .wplb-preview-placeholder {
+    color: #666;
+    font-style: italic;
+    text-align: center;
+    padding: 40px 20px;
+    border: 2px dashed #ccc;
+    border-radius: 6px;
+    font-size: small;
+}
+
+.wplb-flex-container .wplb-preview-notice{
+    background: #fff3cd;
+    border: 1px solid #ffeeba;
+    color: #856404;
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    margin-bottom: 10px;
+}
+.wplb-flex-container .frmb-control .input-control span {
+    display: none !important;
+}
+
+.wplb-flex-container .form-wrap.form-builder .frmb-control li::before {
+    margin: 0 !important;
+}
+
+.wplb-flex-container .form-wrap.form-builder .frmb-control li::after {
+    margin: 0 !important;
+}
+
+.wplb-flex-container .wplb-fb-inner .hidden-field {
+    display: block !important;
+}
+
+.wplb-flex-container .form-elements {
+    font-size: 0.875rem !important;
+}
+
+.wplb-flex-container .form-elements .form-group {
+    flex-direction: column !important;
+}
+
+.wplb-flex-container .form-elements .form-group label {
+    overflow: unset !important;
+}
+
+.wplb-flex-container .form-elements .form-group > .input-wrap {
+    width: auto !important;
+    margin: 0% !important;
+    padding: 0% !important;
+}
+
+.wplb-flex-container .form-elements .form-group > label {
+    margin: 0% !important;
+    padding: 0% !important;
+    width: min-content !important;
+}
+
+@media screen and (max-width: 1000px) {
+    .wplb-flex-container {
+        flex-direction: column;
+    }
+
+    .wplb-flex-container .form-group.placeholder-wrap {
+        display: none !important;
+    }
+
+    .wplb-flex-container .form-elements .form-group {
+        flex-direction: column !important;
+    }
+}
+.wplb-flex-container .wplb-preview-inner * {
+    word-break: break-word;
+    overflow-wrap: break-word;
+}
