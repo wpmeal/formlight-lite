@@ -84,9 +84,6 @@ Addons (Pro):
 
 ![Templates](assets/formlight_addons.png)
 
-
-Thanks — I updated the README to reference the screenshots you added in `assets/`.
-
 ---
 
 ## FAQ
