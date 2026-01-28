@@ -1,7 +1,5 @@
 # FormLight – Lightweight WordPress Form Builder
 
-[![YouTube Demo](https://img.youtube.com/vi/XeN_dRkHBpY/0.jpg)](https://youtu.be/XeN_dRkHBpY)
-
 FormLight is a **lightweight, Gutenberg-native WordPress form builder** for building contact, login/registration, payment, booking, and custom forms — all without writing code. Optional addons integrate with Mailchimp, Stripe, PayPal, Google Sheets, and Zapier.
 
 FormLight Lite is **fast, modular, and developer-friendly**, while FormLight Pro adds templates, email notifications, and integrations.
@@ -111,6 +109,9 @@ Yes, via Stripe & PayPal in Pro.
 **Is it GDPR-compliant?**  
 Yes, using WordPress security standards.
 
+**Is it translation ready?**  
+Yes, It is fully translation ready.
+
 **Can I develop addons?**  
 Yes — see [Addon Development Guide](https://github.com/wpmeal/formlight-addon-example.git)
 
@@ -166,7 +167,7 @@ All libraries are GPL-compatible.
 
 ## License
 
-FormLight is licensed under **GPL v2 or later**. See [LICENSE](LICENSE) for details.
+FormLight is licensed under **GPL v2 or later**.
 
 ---
 
